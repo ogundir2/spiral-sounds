@@ -114,6 +114,9 @@ header img {
 footer {
     justify-content: center;
     margin-top: var(--space-lg);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
 }
 
 .products {

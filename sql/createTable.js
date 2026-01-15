@@ -9,7 +9,7 @@ async function createTable() {
   });
 
   await db.exec(`
-            CREATE TABLE users (
+            CREATE TABLE IF NOT EXISTS users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             name TEXT,
             email TEXT UNIQUE NOT NULL,
