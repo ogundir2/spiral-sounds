@@ -1,6 +1,6 @@
 import express from "express";
 import cors from "cors";
-import { productsRouter } from "./routes/productsRoutes.js";
+import { productsRouter } from "./routes/products.js";
 
 const PORT = 8000;
 const app = express();
